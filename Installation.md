@@ -1,1 +1,13 @@
-Do you find yourself asking: How can I install FGCS on windows, mac, and linux? Well you're in the right place! On the right hand side you can expand this section, select your operating system, and find out how to install FGCS for your system.
+Do you find yourself asking: How can I install FGCS on windows, mac, and linux? Well you're in the right place! Scroll down to the section for you or click your OS on the sidebar to jump to the steps
+
+# Windows 
+
+Windows
+
+# Mac
+
+mac
+
+# Linux
+
+linux
